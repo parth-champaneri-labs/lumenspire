@@ -1,5 +1,5 @@
 // Company information preserved from the original site; email confirmed by the owner.
-export const company = { name: "LumenSpire", email: "hello@lumenspire.com", phone: null as string | null, whatsapp: null as string | null, location: "Gujarat, India" };
+export const company = { name: "Lumenspire", email: "hello@lumenspirelabs.com", phone: null as string | null, whatsapp: null as string | null, location: "Gujarat, India" };
 export const navigation = [
   { label: "Work", href: "#work" }, { label: "Services", href: "#services" },
   { label: "About", href: "#about" }, { label: "Process", href: "#process" }, { label: "Contact", href: "#contact" },

@@ -71,7 +71,7 @@ export default function Comparison() {
             <span className={styles.dividerText}>VS</span>
           </div>
 
-          {/* LumenSpire Side */}
+          {/* Lumenspire Side */}
           <motion.div
             className={styles.sideLumen}
             initial={{ opacity: 0, x: 30 }}
@@ -81,7 +81,7 @@ export default function Comparison() {
           >
             <div className={styles.sideLabelLumen}>
               <Check size={18} className={styles.sideLabelIconLumen} />
-              Built by LumenSpire
+              Built by Lumenspire
             </div>
             <ul className={styles.featureList}>
               {lumenSpireFeatures.map((feature, i) => (

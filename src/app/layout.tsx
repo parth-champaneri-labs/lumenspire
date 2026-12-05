@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { productionSiteUrl } from "@/lib/site-config";
 import localFont from "next/font/local";
 import "./globals.css";
 import "./digital.css";
@@ -13,9 +14,10 @@ const sans = localFont({ src: "../fonts/dm-sans-latin.woff2", weight: "100 1000"
 const editorial = localFont({ src: [{ path: "../fonts/instrument-serif.woff2", weight: "400", style: "normal" }, { path: "../fonts/instrument-serif-italic.woff2", weight: "400", style: "italic" }], variable: "--font-editorial", display: "swap" });
 
 export const metadata: Metadata = {
-  icons: { icon: "/brand/lumenspire-icon.png", shortcut: "/brand/lumenspire-icon.png" },
-  title: "LumenSpire | Modern Software & Digital Solutions",
-  description: "LumenSpire designs and develops modern websites, custom software, and intelligent business solutions that help companies simplify operations and grow.",
+  metadataBase: new URL(productionSiteUrl),
+  icons: { icon: [{ url: "/brand/lumenspire-favicon.svg", type: "image/svg+xml" }, { url: "/brand/lumenspire-favicon-32.png", sizes: "32x32", type: "image/png" }], apple: "/brand/lumenspire-favicon-180.png" },
+  title: "Lumenspire | Modern Software & Digital Solutions",
+  description: "Lumenspire designs and develops modern websites, custom software, and intelligent business solutions that help companies simplify operations and grow.",
 };
 
 export default function RootLayout({

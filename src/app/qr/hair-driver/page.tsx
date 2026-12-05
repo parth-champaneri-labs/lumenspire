@@ -3,7 +3,7 @@ import { getSiteConfig } from "@/lib/site-config";
 import styles from "./page.module.css";
 
 export const metadata: Metadata = {
-  title: "Hair Driver Review QR | LumenSpire",
+  title: "Hair Driver Review QR | Lumenspire",
   robots: { index: false, follow: false },
 };
 
@@ -12,7 +12,7 @@ export default function HairDriverQrPage() {
   return (
     <main className={styles.page}>
       <div className={styles.content}>
-        <p className={styles.eyebrow}>LumenSpire Labs · QR utility</p>
+        <p className={styles.eyebrow}>Lumenspire Labs · QR utility</p>
         <h1>Hair Driver Review QR</h1>
         <p>Scan or download this QR for the permanent printed entry URL.</p>
         <div className={styles.qr}>

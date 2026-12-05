@@ -1,0 +1,4 @@
+import type { Metadata } from "next";
+import { Intro, ServiceList, Callout } from "@/components/studio/Sections";
+export const metadata:Metadata={title:"Services | Lumenspire",description:"Web development, custom software, Android and iOS apps, and business automation.",alternates:{canonical:"/services"}};
+export default function Services(){return <><Intro label="Our services" title="Technology that fits the way you work." description="From your first website to connected business applications, we help you choose and build the right solution."/><section className="st-section st-light"><div className="st-wrap"><ServiceList/></div></section><section className="st-section"><div className="st-wrap st-split"><h2>From idea to working software.</h2><p>We start with your requirements, define a clear scope, design the experience, build and test the solution, and plan ongoing improvements together.</p></div></section><Callout/></>}

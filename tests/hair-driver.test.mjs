@@ -117,7 +117,7 @@ test("the utility page is noindex and the homepage still responds", async () => 
   assert.match(html, /\/api\/qr\/hair-driver/);
   const home = await fetch(origin);
   assert.equal(home.status, 200);
-  assert.match(await home.text(), /LumenSpire/);
+  assert.match(await home.text(), /Lumenspire/);
 });
 
 test("unmatched pages use the branded, non-indexable 404 with only the home CTA", async () => {

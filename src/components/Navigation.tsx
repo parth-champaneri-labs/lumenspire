@@ -42,15 +42,15 @@ export default function Navigation() {
   return <>
     <a href="#main" className="skip-link">Skip to content</a>
     <header className={`site-header page-pad ${scrolled ? "is-scrolled" : ""}`}>
-      <a href="#home" className="wordmark" aria-label="LumenSpire home">
-        <Image className="wordmark-logo" src="/brand/lumenspire-navbar.png" width={764} height={148} alt="" preload />
+      <a href="#home" className="wordmark" aria-label="Lumenspire home">
+        <Image className="wordmark-logo" src="/brand/lumenspire-navbar.svg" width={528} height={120} alt="" preload />
       </a>
       <nav aria-label="Main navigation" className="desktop-nav">{navigation.slice(0, 4).map(item => <a key={item.href} href={item.href}>{item.label}</a>)}</nav>
       <a href="#contact" className="nav-contact">Let’s talk <ArrowUpRight size={17} /></a>
       <button ref={toggle} className="menu-toggle" onClick={() => { restoreMenuFocus.current = true; setOpen(true); }} aria-expanded={open} aria-controls="mobile-menu" aria-label="Open menu"><Menu size={25} /></button>
     </header>
     <dialog ref={dialog} id="mobile-menu" className="menu-dialog" onCancel={() => setOpen(false)} onClose={() => setOpen(false)}>
-      <div className="menu-top"><a href="#home" className="wordmark" aria-label="LumenSpire home" onClick={event => followMenuLink(event, "#home")}><Image className="wordmark-logo" src="/brand/lumenspire-navbar.png" width={764} height={148} alt="" /></a><button onClick={() => setOpen(false)} aria-label="Close menu"><X size={28} /></button></div>
+      <div className="menu-top"><a href="#home" className="wordmark" aria-label="Lumenspire home" onClick={event => followMenuLink(event, "#home")}><Image className="wordmark-logo" src="/brand/lumenspire-navbar.svg" width={528} height={120} alt="" /></a><button onClick={() => setOpen(false)} aria-label="Close menu"><X size={28} /></button></div>
       <span className="mono menu-eyebrow">Good things start with a conversation.</span>
       <nav aria-label="Mobile navigation">{navigation.map((item, index) => <a style={{ animationDelay: `${index * 55}ms` }} key={item.href} href={item.href} onClick={event => followMenuLink(event, item.href)}>{item.label}<ArrowUpRight /></a>)}</nav>
       <div className="menu-bottom"><a href={`mailto:${company.email}`}>{company.email}</a><span>{company.location}</span></div>

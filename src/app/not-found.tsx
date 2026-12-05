@@ -5,7 +5,7 @@ export default function NotFound() {
   return (
     <main className={styles.page}>
       <div className={styles.topline}>
-        <Link href="/" className={styles.brand} aria-label="LumenSpire home">LUMENSPIRE<span aria-hidden="true">.</span></Link>
+        <Link href="/" className={styles.brand} aria-label="Lumenspire home">Lumenspire<span aria-hidden="true">.</span></Link>
         <span className={styles.topnote}>DIGITAL STUDIO</span>
       </div>
       <div className={styles.content}>
