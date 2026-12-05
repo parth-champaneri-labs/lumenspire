@@ -1,0 +1,14 @@
+import type { Metadata } from "next";
+import Image from "next/image";
+import Link from "next/link";
+import { shreeMaruti as project } from "@/lib/studio-projects";
+export const metadata:Metadata={title:"Shree Maruti Jewellers — Website Design | Lumenspire",description:project.description, alternates: { canonical: "/projects/shree-maruti-jewellers" } };
+const base="/projects/shree-maruti-jewellers";
+export default function JewelleryProject(){return <>
+ <section className="st-wrap st-intro case-intro"><Link className="home-text-link st-case-back" href="/projects">← All projects</Link><h1>Shree Maruti Jewellers</h1><p>A responsive brand website designed to bring jewellery collections closer to customers.</p><dl className="case-facts">{[["Industry","Jewellery & retail"],["Our role","Design & development"],["Project","Brand website"],["Status","Live"]].map(([label,value])=><div key={label}><dt>{label}</dt><dd>{value}</dd></div>)}</dl></section>
+ <section className="st-wrap case-showcase jewellery-showcase"><div className="case-desktop"><Image src={project.image} alt="Actual Shree Maruti Jewellers desktop homepage" width={1440} height={552} priority sizes="(max-width:760px) 100vw, 75vw"/></div><div className="case-phone"><Image src={base+"/gallery-mobile.webp"} alt="Actual jewellery gallery on a mobile screen" width={390} height={844} sizes="(max-width:760px) 32vw, 220px"/></div></section>
+ <section className="st-section st-light"><div className="st-wrap st-split"><div><h2>The goal</h2><p>Give customers a clear introduction to the jewellery brand, its collections and the showroom before they visit.</p></div><div><h2>Our approach</h2><p>We paired a warm visual identity with collection-focused layouts, simple navigation and a responsive gallery. The website helps visitors explore the brand and find the next step.</p></div></div></section>
+ <section className="st-section jewellery-gallery"><div className="st-wrap"><h2>A closer look at the collections</h2><figure><Image src={base+"/collection.webp"} alt="Actual signature collection section with jewellery imagery" width={1440} height={900} sizes="(max-width:760px) 100vw, 1200px"/><figcaption>Signature collection presentation on desktop.</figcaption></figure></div></section>
+ <section className="st-section st-light"><div className="st-wrap st-split"><h2>Designed around the brand</h2><div className="case-priorities"><p>Product imagery and a consistent visual identity take priority over unnecessary interface elements.</p><p>Mobile visitors can browse the gallery and navigate to showroom information without a complicated shopping flow.</p><p>Selected website visuals are shown here. Client destinations and internal implementation details are not included.</p></div></div></section>
+ <section className="st-callout"><div className="st-wrap"><h2>Need a website for your brand?</h2><Link className="st-button st-white" href="/contact">Talk to us</Link></div></section>
+</>}

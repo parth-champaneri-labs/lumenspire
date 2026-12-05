@@ -28,7 +28,7 @@ export default function ConnectedSystems() {
           <div className={styles.topline}><span className="mono">The connected workspace</span><span className={styles.legend}><i />One shared system</span></div>
           <div className={styles.hub}>
             
-            {/* <div><span className={`mono ${styles.eyebrow}`}>Built around your business</span><Image src="/brand/lumenspire-navbar.png" width={764} height={148} alt="LumenSpire" className={styles.logo} /></div> */}
+            {/* <div><span className={`mono ${styles.eyebrow}`}>Built around your business</span><Image src="/brand/lumenspire-navbar.svg" width={528} height={120} alt="Lumenspire" className={styles.logo} /></div> */}
             {/* <span className={styles.hubNumber}>modules</span> */}
           </div>
           <div className={styles.network}>

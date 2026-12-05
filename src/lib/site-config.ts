@@ -1,6 +1,6 @@
 const clientSlug = "hair-driver";
 const qrRedirectPath = `/r/${clientSlug}`;
-const productionSiteUrl = "https://lumenspirelabs.com";
+export const productionSiteUrl = "https://lumenspirelabs.com";
 const productionReviewAppUrl = "https://hairdriver.lumenspirelabs.com";
 
 /** Accept only an origin, so paths and query strings cannot change a QR or redirect. */

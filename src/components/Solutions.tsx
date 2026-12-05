@@ -53,7 +53,7 @@ export default function Solutions() {
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
           >
-            <span className={styles.centerLabel}>LumenSpire</span>
+            <span className={styles.centerLabel}>Lumenspire</span>
             <span className={styles.centerSub}>Business System</span>
           </motion.div>
 
@@ -110,7 +110,7 @@ export default function Solutions() {
         {/* Mobile Flow */}
         <div className={styles.mobileFlow}>
           <div className={styles.mobileCenterNode}>
-            <span className={styles.centerLabel}>LumenSpire</span>
+            <span className={styles.centerLabel}>Lumenspire</span>
             <span className={styles.centerSub}>Business System</span>
           </div>
           <div className={styles.mobileConnector} />
